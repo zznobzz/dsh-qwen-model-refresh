@@ -14,6 +14,8 @@
         intervalMinutes: 60
         # Run one refresh cycle shortly after the profile settles.
         runOnStart: true
-        # Case-insensitive regex of model ids to ignore (non-chat models and
-        # the router alias). Uncomment to override the built-in default:
-        # excludePattern: '(^auto$|image|audio|video|tts|asr|^wan)'
+        # Case-insensitive regex of model ids to ignore. Built-in default drops
+        # non-chat models and the router alias; this profile wants the full
+        # disclosed list, so only the `auto` router alias (not a real model id)
+        # stays excluded:
+        excludePattern: '^auto$'

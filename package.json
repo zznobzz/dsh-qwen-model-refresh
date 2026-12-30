@@ -1,6 +1,6 @@
 {
   "name": "dsh-qwen-model-refresh",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Hourly refresh of Qwen Token Plan model routes for DeepSeek Harness: discovers newly released chat models and adds them to the configured provider routes.",
   "license": "MIT",
   "repository": {
@@ -22,6 +22,9 @@
     "README.md",
     "LICENSE"
   ],
+  "engines": {
+    "dsh": ">=0.2.1 <0.5.0-0"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
